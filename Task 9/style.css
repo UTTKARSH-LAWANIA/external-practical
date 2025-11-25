@@ -1,0 +1,53 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+    /* Remove gradient so JS can overwrite background */
+    background: #ffffff;
+    transition: background 0.5s ease;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: white;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.btn-container {
+    margin-top: 15px;
+}
+
+.color-btn {
+    padding: 12px 35px;
+    font-size: 18px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 50px;
+    font-weight: 500;
+    color: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#redBtn { background: #e63946; }
+#greenBtn { background: #2a9d8f; }
+#blueBtn { background: #457b9d; }
+
+.color-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
